@@ -28,6 +28,7 @@ flex-direction: column;
 border-radius: 18px;
 gap: 40px;
 background-color: white;
+position: relative;
 }
 
 .mainImage {
@@ -114,4 +115,12 @@ button {
 .iconDiv {
     display: flex;
     gap: 10px;
+}
+
+.infoIcon {
+    height: 60px;
+    width: 60px;
+    position: absolute;
+    top: 3px;
+    left: 300px;
 }
